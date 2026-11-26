@@ -1,0 +1,49 @@
+body {
+    
+    color: #000000;
+    background-color: #dbc9c9;
+    font-family: Arial, sans-serif;
+    font-size: 1.1rem;
+    line-height: 1.5;
+
+}
+
+p{
+
+    text-align: justify;
+    margin: 20px 50px;
+    max-width: 800px;
+    line-height: 1.5;
+
+}
+
+.se{
+
+    text-align: justify;
+    margin: 20px auto;
+    font-size: 1.1rem;
+
+}
+
+h1{
+    
+    text-align: center;
+    font-family: monospace;
+    font-size: 3rem;
+}
+
+figure{
+
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    margin: 50px 0;
+
+}
+
+figcaption{
+
+    text-align: justify;
+    font-size: 10px;    
+
+}
